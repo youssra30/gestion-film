@@ -1,0 +1,52 @@
+{
+  "films": [
+    {
+      "id": "1",
+      "titre": "AKA",
+      "genre": "Thriller",
+      "stock": 3,
+      "evaluation": 2,
+      "like": true
+    },
+    {
+      "titre": "Elemental",
+      "genre": "Comédie",
+      "stock": 8,
+      "evaluation": "4.5",
+      "like": true,
+      "id": "2"
+    },
+    {
+      "titre": "Fast X",
+      "genre": "Action",
+      "stock": 7,
+      "evaluation": 3.5,
+      "like": false,
+      "id": "4"
+    },
+    {
+      "titre": "John Wick 4",
+      "genre": "Action",
+      "stock": "3",
+      "evaluation": 4.7,
+      "like": false,
+      "id": "5"
+    },
+    {
+      "titre": "Babylon",
+      "genre": "Comédie",
+      "stock": 10,
+      "evaluation": "8",
+      "like": true,
+      "id": "6"
+    },
+    {
+      "titre": "The Equalizer 3",
+      "genre": "Thriller",
+      "stock": 4,
+      "evaluation": 4.1,
+      "like": true,
+      "id": "7"
+    }
+  ]
+}
